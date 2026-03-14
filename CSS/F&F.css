@@ -1,0 +1,62 @@
+@font-face {
+    src:url("quiksilver-fast.regular.ttf");
+    font-family: FF;
+
+}
+
+
+
+body{
+    color: whitesmoke;
+    text-align: center;
+    font-family: 'FF', sans-serif;
+}
+
+.hero{
+    background-image: url("images/F2.jpg");
+    background-size: cover;
+    margin: 0;
+    
+   
+}
+
+#main-logo{
+    width: 400px;
+    margin:20 0 200 0;
+    border-radius: 50 round solid black ;
+
+}
+
+#title{
+    color: black;
+    font-family: FF;
+
+}
+
+.yt{
+    color: black;
+    font-family: 'FF';
+    text-align: center;
+    margin: 10 0 0 0;
+    font-size: 25;
+}
+
+.btn{
+    padding: 6px 12px;
+    background: white;
+    border: none;
+    font-family: 'FF', sans-serif;
+    color:black;
+    font-weight: 800;
+    cursor: pointer;
+    
+    
+    
+
+}
+.fast{
+    color: black;
+    font-family: FF;
+    border-bottom: 4px solid black;
+
+}

@@ -1,0 +1,40 @@
+body{
+    margin: 20px;
+    font-family: brush script MT , cursive;
+}
+
+.card{
+    width: 300px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #f5ebe0;
+    color: #606c38;
+    border-style:outset;
+    border-top: 6px solid #606c38;
+    border-left: 6px solid #606c38;
+    border-bottom: 6px solid #283618;
+    border-right: 6px solid #283618;
+
+}
+
+.pic{
+    display:block;
+    width: 100px;
+    border-radius: 15px;
+    border-style:outset;
+    border-top: 2px solid #606c38;
+    border-left: 3px solid #606c38;
+    border-bottom: 3px solid #283618;
+    border-right: 2px solid #283618;
+}
+
+
+text-center{
+    text-align: center;
+}
+
+
+    

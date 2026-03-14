@@ -1,0 +1,138 @@
+
+body{
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+    color: white;
+    background: linear-gradient(lightskyblue, pink);
+}
+
+#pic{
+    width: 200px;
+    border-radius: 50%;
+    border: 8px solid grey;
+
+}
+h1, h2, h3, h4, p {
+    text-shadow: 0px 0px 1px black;
+}
+
+#age{
+    background: grey;
+    padding: 3 8;
+    border-radius: 5px;
+    margin: 15px 0 10px 0;
+
+}
+#date{
+     background: grey;
+     padding: 3 7;
+     border-radius: 5px;
+     margin: 0;
+
+}
+
+#head{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section{
+    margin-top: 50px;
+}
+
+.gift-title{
+    margin-bottom: 10px;
+}
+
+.gift-hint{
+    margin-top: 0;
+}
+.img-section1{
+    margin-top: 50px;
+}
+
+
+
+
+.gift-img{
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border: 8px solid white;
+    border-radius: 9px;
+    background-image: url("images/Gift wrap.jpg");     
+    background-size: cover;
+
+
+}
+
+.gift-img:hover{
+     background-image: url("images/Dog.gif"); 
+}
+
+
+.tease{
+    margin: 30 auto;
+    width: 400px;
+    height: 400px;
+    border: 8px solid white;
+    border-radius: 9px;
+    background-image: url("images/Gift wrap.jpg");     
+    background-size: cover;
+
+}
+.tease:hover{
+    background-image: url("images/Tease.gif"); 
+}
+
+
+.thank{
+    margin: 30 auto;
+    width: 400px;
+    height: 400px;
+    border: 8px solid white;
+    border-radius: 9px;
+    background-image: url("images/Gift wrap.jpg");     
+    background-size: cover;
+
+}
+
+.thank:hover{
+    background-image: url("images/Thank.gif"); 
+}
+
+
+.last{
+    margin: 30 auto;
+    width: 400px;
+    height: 400px;
+    border: 8px solid white;
+    border-radius: 9px;
+    background-image: url("images/Gift wrap.jpg");     
+    background-size: cover;
+}
+
+.last:hover{ 
+    background-image: url("images/Lot.gif");
+}
+
+.sq{
+    margin: 30 auto;
+    width: 400px;
+    height: 200px;
+    border: 8px solid white;
+    border-radius: 9px;
+    background-image: url("images/Gift wrap.jpg");     
+    background-size: cover;
+}
+.sq:hover{ 
+    background-image: url("images/Leo.gif");
+}
+
+.link{
+    width: 400px;
+    margin: 20 auto 40 auto;
+    font-size: 16;
+    font-style: italic;
+}
