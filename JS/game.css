@@ -1,0 +1,59 @@
+body{
+    margin:0;
+    background:#1b244a;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container{
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    height:100vh;
+    color:white;
+}
+
+.team{
+    text-align:center;
+}
+
+.score{
+    background:black;
+    color:#ff4d6d;
+    font-size:70px;
+    padding:20px 40px;
+    margin:20px 0;
+    border-radius:8px;
+}
+
+.buttons button{
+    background:transparent;
+    border:2px solid #9aabd8;
+    color:#9aabd8;
+    padding:10px 15px;
+    margin:5px;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#9aabd8;
+    color:#1b244a;
+}
+
+.reset-btn{
+    display:block;
+    margin:20px auto;
+    padding:10px 20px;
+    font-size:18px;
+    border:none;
+    background:#ff4d6d;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.reset-btn:hover{
+    background:#ff2e55;
+}
+
